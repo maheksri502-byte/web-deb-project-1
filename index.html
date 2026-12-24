@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A collection of HTML and CSS assignments, experiments, and frontend practice projects.">
+  <title>Web Development Practice Portfolio</title>
+  <style>
+    :root { color-scheme: light; --ink: #172033; --muted: #64748b; --accent: #2563eb; --surface: #ffffff; --page: #f1f5f9; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: var(--page); color: var(--ink); line-height: 1.6; }
+    header { padding: 3.5rem 1.25rem; text-align: center; color: white; background: linear-gradient(120deg, #172554, #2563eb); }
+    header h1 { margin: 0 0 .5rem; font-size: clamp(2rem, 5vw, 3rem); }
+    header p { max-width: 650px; margin: auto; color: #dbeafe; }
+    main { width: min(1050px, calc(100% - 2rem)); margin: 2rem auto 4rem; }
+    .section-title { margin: 2rem 0 1rem; font-size: 1.5rem; }
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
+    .card { display: block; padding: 1.25rem; background: var(--surface); border: 1px solid #e2e8f0; border-radius: 14px; color: inherit; text-decoration: none; box-shadow: 0 4px 14px #0f172a0a; transition: transform .18s ease, box-shadow .18s ease; }
+    .card:hover, .card:focus-visible { transform: translateY(-3px); box-shadow: 0 10px 24px #0f172a16; outline: 2px solid var(--accent); outline-offset: 2px; }
+    .card h3 { margin: 0 0 .4rem; color: var(--accent); }
+    .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+    footer { padding: 1.5rem; text-align: center; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Web Development Practice</h1>
+    <p>A collection of my HTML, CSS, layout experiments, college assignments, and frontend projects.</p>
+  </header>
+  <main>
+    <h2 class="section-title">Featured projects</h2>
+    <section class="projects" aria-label="Featured projects">
+      <a class="card" href="amazonclone.html"><h3>Amazon Clone</h3><p>A responsive shopping homepage built with HTML and CSS.</p></a>
+      <a class="card" href="practical.html"><h3>Watch Store</h3><p>A simple product card and product page exercise.</p></a>
+      <a class="card" href="assignment3.html"><h3>College Website</h3><p>A college information page with a dropdown navigation menu.</p></a>
+      <a class="card" href="assignment4.html"><h3>Image Slider</h3><p>A CSS animation exercise featuring image slides.</p></a>
+    </section>
+    <h2 class="section-title">HTML experiments</h2>
+    <section class="projects" aria-label="HTML experiments">
+      <a class="card" href="exp1.html"><h3>Experiment 1</h3><p>Lists, text formatting, and course curriculum.</p></a>
+      <a class="card" href="exp2.html"><h3>Experiment 2</h3><p>A sample news page with media elements and navigation.</p></a>
+      <a class="card" href="exp3.html"><h3>Experiment 3</h3><p>Continue exploring the HTML practice exercises.</p></a>
+      <a class="card" href="exp10.html"><h3>Experiment 10</h3><p>Open the tenth HTML and CSS practice exercise.</p></a>
+    </section>
+    <h2 class="section-title">Assignments</h2>
+    <section class="projects" aria-label="Assignments">
+      <a class="card" href="assignment1.html"><h3>Assignment 1</h3><p>Grid layout with navigation and image gallery.</p></a>
+      <a class="card" href="assignment2.html"><h3>Assignment 2</h3><p>A scrollable image gallery using CSS Grid.</p></a>
+      <a class="card" href="assignment3.html"><h3>Assignment 3</h3><p>College website layout and dropdown menus.</p></a>
+      <a class="card" href="assignment4.html"><h3>Assignment 4</h3><p>Animated image slider layout.</p></a>
+    </section>
+  </main>
+  <footer>Built as a personal web development practice portfolio.</footer>
+</body>
+</html>
